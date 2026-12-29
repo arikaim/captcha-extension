@@ -2,7 +2,7 @@
 {% set site_key = config.getValue('site_key') %}
 
 {% if site_key is empty %}
-    {{ component('semantic~message.error',{ message: 'Missing required parameter site key'}) }}
+    {{ component('system:admin.alert.error',{ message: 'Missing required parameter site key'}) }}
 {% else %}
     <script>
         var onRecaptchaLoad = function() {
